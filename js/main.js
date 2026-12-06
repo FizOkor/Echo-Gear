@@ -26,28 +26,14 @@
         }
     });
 
-    // Sticky navbar: scrolled state + hide/show on scroll direction
-    let lastScrollTop = 0;
+    // Sticky navbar: switch to the solid/compact state once the page is scrolled.
+    // The navbar stays visible at all scroll positions.
     const navEl = document.getElementById('navbar');
+    const SOLID_THRESHOLD = 40;
 
     function handleNavScroll() {
         const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-        const scrollingDown = scrollTop > lastScrollTop;
-        const isMenuOpen = $navLinks.hasClass('active');
-
-        if (scrollTop > 40) {
-            navEl.classList.add('scrolled');
-        } else {
-            navEl.classList.remove('scrolled');
-        }
-
-        if (scrollTop > 320 && scrollingDown && !isMenuOpen) {
-            navEl.classList.add('nav-hidden');
-        } else {
-            navEl.classList.remove('nav-hidden');
-        }
-
-        lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+        navEl.classList.toggle('scrolled', scrollTop > SOLID_THRESHOLD);
     }
 
     window.addEventListener('scroll', handleNavScroll, { passive: true });
