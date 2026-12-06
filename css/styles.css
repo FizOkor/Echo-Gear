@@ -220,7 +220,7 @@ h1, h2, h3, h4 {
   justify-content: space-between;
   padding: 22px 40px;
   background: transparent;
-  transition: background-color 0.35s ease, box-shadow 0.35s ease, padding 0.35s ease, transform 0.35s ease;
+  transition: background-color 0.35s ease, box-shadow 0.35s ease, padding 0.35s ease;
 }
 
 .navbar.scrolled {
@@ -229,10 +229,6 @@ h1, h2, h3, h4 {
   -webkit-backdrop-filter: saturate(120%) blur(14px);
   box-shadow: 0 1px 0 rgba(16, 24, 32, 0.06);
   padding: 16px 40px;
-}
-
-.navbar.nav-hidden {
-  transform: translateY(-100%);
 }
 
 /* Logo */
