@@ -641,6 +641,13 @@ h1, h2, h3, h4 {
 .hero-product-img {
   width: 100%;
   max-width: 440px;
+  /* Keep every slide the same height so the card cannot resize
+     when an image with a different intrinsic ratio is loaded. */
+  aspect-ratio: 1 / 1;
+  height: auto;
+  /* Letterbox non-square images instead of stretching or cropping them. */
+  object-fit: contain;
+  object-position: center;
   margin: 10px auto 10px;
   display: block;
   filter: drop-shadow(0 24px 36px rgba(0,0,0,0.35));
