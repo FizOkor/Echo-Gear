@@ -466,7 +466,7 @@ h1, h2, h3, h4 {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   gap: 32px;
-  align-items: end;
+  align-items: center;
   padding: 0px 0 72px;
   min-height: calc(100vh - 124px);
 }
