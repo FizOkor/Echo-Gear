@@ -999,9 +999,9 @@ h1, h2, h3, h4 {
   color: #F7F6F3;
   border-color: var(--ink);
 }
-.btn-cart:hover i {
+/* .btn-cart:hover i {
   transform: rotate(90deg);
-}
+} */
 .btn-cart.added {
   background: #1f6a45;
   color: #fff;
