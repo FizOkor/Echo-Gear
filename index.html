@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="./lib/font-awesome/css/all.min.css">
     
     <!-- JQuery -->
-    <script src="./lib/jquery/jquery-3.7.1.min.js"></script>
+    <script src="./lib/jquery/jquery-3.7.1.min.js" defer></script>
 
     <!-- Animate.css -->
     <link href="./lib/animate/animate.min.css" rel="stylesheet">
@@ -342,7 +342,16 @@
                 <div class="owl-carousel services-carousel">
                     <div class="service-card">
                         <div class="service-img">
-                            <img src="./images/services-carousel/service-1.webp" alt="Noise-canceling headphones in use">
+                            <img
+                                src="./images/services-carousel/optimized/service-1-900.webp"
+                                srcset="./images/services-carousel/optimized/service-1-600.webp 600w,
+                                        ./images/services-carousel/optimized/service-1-900.webp 900w,
+                                        ./images/services-carousel/optimized/service-1-1200.webp 1200w"
+                                sizes="(max-width: 680px) 92vw, (max-width: 1100px) 48vw, 411px"
+                                width="900" height="600"
+                                decoding="async"
+                                fetchpriority="high"
+                                alt="Noise-canceling headphones in use">
                         </div>
                         <div class="service-body">
                             <p class="service-kicker">Focus, uninterrupted</p>
@@ -353,7 +362,15 @@
 
                     <div class="service-card">
                         <div class="service-img">
-                            <img src="./images/services-carousel/service-2.webp" alt="Headphone repair service">
+                            <img
+                                src="./images/services-carousel/optimized/service-2-900.webp"
+                                srcset="./images/services-carousel/optimized/service-2-600.webp 600w,
+                                        ./images/services-carousel/optimized/service-2-900.webp 900w,
+                                        ./images/services-carousel/optimized/service-2-1200.webp 1200w"
+                                sizes="(max-width: 680px) 92vw, (max-width: 1100px) 48vw, 411px"
+                                width="900" height="600"
+                                decoding="async"
+                                alt="Headphone repair service">
                         </div>
                         <div class="service-body">
                             <p class="service-kicker">Care that lasts</p>
@@ -364,7 +381,15 @@
 
                     <div class="service-card">
                         <div class="service-img">
-                            <img src="./images/services-carousel/service-3.webp" alt="Durable stylish headphones">
+                            <img
+                                src="./images/services-carousel/optimized/service-3-900.webp"
+                                srcset="./images/services-carousel/optimized/service-3-600.webp 600w,
+                                        ./images/services-carousel/optimized/service-3-900.webp 900w,
+                                        ./images/services-carousel/optimized/service-3-1200.webp 1200w"
+                                sizes="(max-width: 680px) 92vw, (max-width: 1100px) 48vw, 411px"
+                                width="900" height="600"
+                                decoding="async"
+                                alt="Durable stylish headphones">
                         </div>
                         <div class="service-body">
                             <p class="service-kicker">Made to endure</p>
@@ -375,7 +400,15 @@
 
                     <div class="service-card">
                         <div class="service-img">
-                            <img src="./images/services-carousel/service-4.webp" alt="Audio accessories">
+                            <img
+                                src="./images/services-carousel/optimized/service-4-900.webp"
+                                srcset="./images/services-carousel/optimized/service-4-600.webp 600w,
+                                        ./images/services-carousel/optimized/service-4-900.webp 900w,
+                                        ./images/services-carousel/optimized/service-4-1200.webp 1200w"
+                                sizes="(max-width: 680px) 92vw, (max-width: 1100px) 48vw, 411px"
+                                width="900" height="1353"
+                                decoding="async"
+                                alt="Audio accessories">
                         </div>
                         <div class="service-body">
                             <p class="service-kicker">The full setup</p>
@@ -386,7 +419,15 @@
 
                     <div class="service-card">
                         <div class="service-img">
-                            <img src="./images/services-carousel/service-5.webp" alt="Gaming headset">
+                            <img
+                                src="./images/services-carousel/optimized/service-5-900.webp"
+                                srcset="./images/services-carousel/optimized/service-5-600.webp 600w,
+                                        ./images/services-carousel/optimized/service-5-900.webp 900w,
+                                        ./images/services-carousel/optimized/service-5-1200.webp 1200w"
+                                sizes="(max-width: 680px) 92vw, (max-width: 1100px) 48vw, 411px"
+                                width="900" height="600"
+                                decoding="async"
+                                alt="Gaming headset">
                         </div>
                         <div class="service-body">
                             <p class="service-kicker">Play to win</p>
@@ -476,10 +517,10 @@
 
     <!-- WOW.js script -->
     <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script> -->
-    <script src="./lib/wow/wow.min.js"></script>
-    <script src="./lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="./lib/wow/wow.min.js" defer></script>
+    <script src="./lib/owlcarousel/owl.carousel.min.js" defer></script>
 
 
-    <script src="./js/main.js"></script>
+    <script src="./js/main.js" defer></script>
 </body>
 </html>

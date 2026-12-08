@@ -1,5 +1,10 @@
 {
+  "scripts": {
+    "start": "serve .",
+    "optimize:images": "node scripts/optimize-images.mjs"
+  },
   "devDependencies": {
-    "serve": "^14.2.8"
+    "serve": "^14.2.8",
+    "sharp": "^0.35.6"
   }
 }
